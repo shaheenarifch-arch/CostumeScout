@@ -100,5 +100,19 @@
     "google_quality_passed": true,
     "eeat_score": 100,
     "seo_aeo_score": 10.0
+  },
+  {
+    "keyword": "how to wear frame glasses with costume masks",
+    "title": "How to Wear Frame Glasses With Costume Masks: Simple Steps",
+    "description": "Learn how to wear frame glasses with costume masks comfortably: fit checks, step-by-step setup, safety tips, and fixes for fogging and slipping.",
+    "file": "how-to-wear-frame-glasses-with-costume-masks.html",
+    "date": "2026-12-07",
+    "archetype": "how_to",
+    "archetype_confidence": 0.94,
+    "risk_level": "medium",
+    "requires_human_review": true,
+    "google_quality_passed": false,
+    "eeat_score": 92,
+    "seo_aeo_score": 9.1
   }
 ]
