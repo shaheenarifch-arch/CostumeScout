@@ -114,5 +114,19 @@
     "google_quality_passed": false,
     "eeat_score": 92,
     "seo_aeo_score": 9.1
+  },
+  {
+    "keyword": "frame glasses that fit over costume face paint",
+    "title": "Frame Glasses That Fit Over Costume Face Paint Compared",
+    "description": "Compare frame glasses that fit over costume face paint: kids' Harry Potter specs, tortoise, black and aviator styles, and what to check first.",
+    "file": "frame-glasses-that-fit-over-costume-face-paint.html",
+    "date": "2026-12-08",
+    "archetype": "comparison",
+    "archetype_confidence": 0.57,
+    "risk_level": "low",
+    "requires_human_review": false,
+    "google_quality_passed": true,
+    "eeat_score": 100,
+    "seo_aeo_score": 9.71
   }
 ]
