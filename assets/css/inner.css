@@ -50,3 +50,7 @@ main .pick a{color:var(--ink)}main table{max-width:100%}
 .picks8 ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 18px}.picks8 li a{display:block;color:var(--ink);text-decoration:none}.picks8 li img{width:100%;aspect-ratio:4/5;object-fit:contain;background:#fff;border-radius:6px;padding:12px}
 .picks8 b{display:block;margin-top:10px;font-size:18px;line-height:1.25}.picks8 li a:hover b{text-decoration:underline;text-underline-offset:4px}.picks8 li span{display:block;color:var(--soft-ink);font-size:15.5px;line-height:1.35;margin-top:2px}.picks8 i{display:block;font-style:normal;font-weight:700;margin-top:4px}.picks8 .note{margin:22px 0 0;font-size:14.5px;line-height:1.5;color:var(--soft-ink)}
 @media(max-width:700px){.picks8{width:calc(100% - 32px)}.picks8 ul{grid-template-columns:1fr 1fr}}
+
+/* blog bot pages: its style blocks load after this file, so these need to win */
+main .gv-tag{background:#f6e4e7;color:var(--act)}main .hero-image,main .gv-hero svg{border-radius:10px;box-shadow:none}
+main .article-card section:has(> h2[id^="quick-answer"]){border:1px solid var(--rule);border-radius:8px;background:var(--soft);padding:4px 22px 12px}
